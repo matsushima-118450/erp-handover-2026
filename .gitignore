@@ -1,0 +1,23 @@
+# Binary source files (converted to Markdown and stored in docs/handover-2026/)
+*.pdf
+*.docx
+*.xlsx
+*.xls
+*.pptx
+*.ppt
+
+# Source text files (converted to Markdown)
+*.txt
+!README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
