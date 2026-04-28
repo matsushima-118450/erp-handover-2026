@@ -14,6 +14,7 @@
 | ファイル | 内容 |
 |---|---|
 | [v5-effectiveness-interview.md](v5-effectiveness-interview.md) | 担当者インタビュー - 定量的改善、人材育成、プロジェクト学習 |
+| [v5-project-lessons-learned.md](v5-project-lessons-learned.md) | プロジェクト課題と教訓 - 準備不足、体制脆弱性、コミュニケーション課題、ベンダー評価 |
 
 ## 背景
 
