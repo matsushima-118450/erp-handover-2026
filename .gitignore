@@ -26,3 +26,9 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+
+# Image files (converted to docs/handover-2026 if needed)
+*.png
+*.jpg
+*.jpeg
+*.gif
