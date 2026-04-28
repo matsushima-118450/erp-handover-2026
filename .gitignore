@@ -1,3 +1,8 @@
+# source-data folder: local storage for source binary files
+# Exception: README.md is tracked for documentation
+source-data/*
+!source-data/README.md
+
 # Binary source files (converted to Markdown and stored in docs/handover-2026/)
 *.pdf
 *.docx
