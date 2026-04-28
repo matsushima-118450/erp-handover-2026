@@ -6,6 +6,14 @@
 - docs/handover-2026/
 - docs/handover-2026/README.md
 
+## ファイル管理方針
+**GitHub には Markdown・テキスト・スクリプトのみを保管する。**  
+PDF・PowerPoint（.pptx）・Excel（.xlsx）・Word（.docx）などのバイナリファイルは GitHub には置かない。
+
+- 元資料の保管場所: SharePoint（準備中）
+- SharePoint 上に専用フォルダを確保し次第、各資料のリンクを `docs/handover-2026/04_sources/README.md` に追記する。
+- GitHub 側には SharePoint リンクと資料の概要・利用目的のみ記録する。
+
 ## 1. 背景
 matsushima の退職にあたり、過去から現在に至るシステム変遷の状況を整理し、後任者が短時間で全体像を把握できる状態にするため、本資料を作成する。
 
