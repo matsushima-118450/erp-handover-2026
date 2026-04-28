@@ -27,8 +27,25 @@
 - 共同会議10回は本文の重複掲載があるため、意思決定箇所は重複を除いて最終版に整理する。
 - ファイル名 `共同会議7回..md` は命名正規化候補（次工程で `共同会議7回.md` への変更を検討）。
 
+## 2011-02〜2011-04 日次精緻化（追加）
+
+| 日付 | 主要イベント | 根拠 |
+|---|---|---|
+| 2011-02-02 | 共同会議9回、OT1進捗確認とOT2方針確認 | `docs/handover-2026/04_sources/pdf-text-md/共同会議9回.md` |
+| 2011-02-03 | 本稼動に向けた残タスク整理 | `docs/handover-2026/04_sources/pdf-text-md/共同会議9回.md` |
+| 2011-02-25 | 本番稼動判定チェックリスト改定 | `docs/handover-2026/04_sources/pdf-text-md/本番稼動判定会議資料.md` |
+| 2011-03-16 | 本番稼動判定会議実施 | `docs/handover-2026/04_sources/pdf-text-md/本番稼動判定会議資料.md` |
+| 2011-03-24 | 判定チェックシート改定（共同会議10回資料） | `docs/handover-2026/04_sources/pdf-text-md/共同会議10回.md` |
+| 2011-03-25 | 共同会議10回、本稼動対応と体制費用承認確認 | `docs/handover-2026/04_sources/pdf-text-md/共同会議10回.md` |
+| 2011-03-31 | 残高移行データ実績入力確認の期限 | `docs/handover-2026/04_sources/pdf-text-md/共同会議10回.md` |
+| 2011-04-01 | 本稼働に向けた最終移行局面 | `docs/handover-2026/04_sources/pdf-text-md/共同会議10回.md` |
+| 2011-04-11 | 債権債務の完了日記載 | `docs/handover-2026/04_sources/pdf-text-md/共同会議10回.md`, `docs/handover-2026/04_sources/pdf-text-md/本番稼動判定会議資料.md` |
+| 2011-04-15 | 異常時対応教育の期限 | `docs/handover-2026/04_sources/pdf-text-md/共同会議10回.md` |
+| 2011-04-20 | DWH/棚卸未対応項目の期限 | `docs/handover-2026/04_sources/pdf-text-md/共同会議10回.md`, `docs/handover-2026/04_sources/pdf-text-md/本番稼動判定会議資料.md` |
+| 2011-04-24/25 | 販売・購買・生産・検査のマスタ体制整備期限 | `docs/handover-2026/04_sources/pdf-text-md/共同会議10回.md`, `docs/handover-2026/04_sources/pdf-text-md/本番稼動判定会議資料.md` |
+
 ## 次工程
 
 1. 各会議の「決定事項」を箇条書きで3〜5件に正規化する。
-2. 本番稼動判定会議資料を基準に、判定前後（2月〜4月）のイベントを日単位で再配置する。
-3. 本表を元に時系列マスター草案を作成する。
+2. 日次精緻化したイベントへ「意思決定」「影響」の定型項目を付与する。
+3. 本表を元に時系列マスター v1.0 を作成する。
