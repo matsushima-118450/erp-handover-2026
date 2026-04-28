@@ -14,3 +14,4 @@
 ## 計画書
 - 2026-04-28: `2026-04-28_project-chronology-plan.md`
 - 2026-04-28: `2026-04-28_meeting-decision-extract.md`
+- 2026-04-28: `2026-04-28_project-chronology-master-draft.md`
