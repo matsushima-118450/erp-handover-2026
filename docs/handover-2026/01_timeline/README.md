@@ -10,3 +10,6 @@
 - 結果
 
 テンプレート: ../_templates/timeline-entry.md
+
+## 計画書
+- 2026-04-28: `2026-04-28_project-chronology-plan.md`
