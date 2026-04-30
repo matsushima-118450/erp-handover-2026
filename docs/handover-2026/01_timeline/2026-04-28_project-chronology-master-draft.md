@@ -34,7 +34,7 @@
 - 根拠資料:
   - `docs/handover-2026/04_sources/pptx-markdown/瑞穂プロジェクト提案依頼書抜粋.md`
   - `docs/handover-2026/04_sources/docx-markdown/2031年ERP刷新に向けた完遂戦略書.md`
-  - `docs/handover-2026/03_proposals/erp-renewal-it-strategy-proposal.md`
+  - `docs/handover-2026/03_proposals/03_erp-renewal-it-strategy-proposal.md`
 
 ## 2. プロジェクト中（実行・収束）
 
@@ -184,8 +184,8 @@
 - 根拠資料:
   - `docs/handover-2026/06_v5-effectiveness/v5-effectiveness-interview.md`
   - `docs/handover-2026/06_v5-effectiveness/v5-project-lessons-learned.md`
-  - `docs/handover-2026/03_proposals/matsushima-observations-executive-summary.md`
-  - `docs/handover-2026/03_proposals/matsushima-observations-execution-plan.md`
+  - `docs/handover-2026/03_proposals/02_matsushima-observations-executive-summary.md`
+  - `docs/handover-2026/03_proposals/04_matsushima-observations-execution-plan.md`
 
 ## 4. 主要意思決定ポイント（抜粋）
 

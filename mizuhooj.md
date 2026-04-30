@@ -1,3 +1,62 @@
+# 基幹システム・ERP刷新 総合整理ノート
+
+- 作成日: 2026-04-28
+- 記録者: 松島
+- 区分: 社内検討資料（私見・分析・提言を含む）
+
+---
+
+## このファイルについて
+
+本ファイルは、瑞穂プロジェクト（2009〜2011年）から現在のV5バージョンアップ、および2031年ERP刷新に向けた課題・背景・提言を、複数の社内・外部資料をもとに横断的に整理したものです。
+
+---
+
+## 関連ドキュメント一覧（リポジトリ内）
+
+### タイムライン・経緯
+
+| ドキュメント | 内容 |
+|---|---|
+| [瑞穂PJ正式発足前の活動記録（2009年）](docs/handover-2026/01_timeline/2009_pre-launch-activities.md) | 中期経営計画の要旨・CSF策定・プロジェクト発足までの活動 |
+| [プロジェクト時系列整理計画](docs/handover-2026/01_timeline/2026-04-28_project-chronology-plan.md) | V5バージョンアップの経緯・人財育成・プロジェクト全体計画 |
+| [プロジェクト時系列マスター（ドラフト）](docs/handover-2026/01_timeline/2026-04-28_project-chronology-master-draft.md) | 発足前〜本番稼動までの年表 |
+| [CSF分析・重要課題決定経緯](docs/handover-2026/01_timeline/mizuho-project-csf-analysis.md) | 在庫・稼働率・業務プロセスの3課題確定の経緯 |
+
+### 提言・所感
+
+| ドキュメント | 内容 |
+|---|---|
+| [情報システム部門あて 助言資料](docs/handover-2026/03_proposals/01_matsushima-advisory-to-is-dept.md) | 瑞穂PJ参画者・再雇用スタッフとしての現状所見と具体的助言 |
+| [ERP刷新 経営向けサマリー](docs/handover-2026/03_proposals/02_matsushima-observations-executive-summary.md) | 現状認識・V5評価・三菱UFJ指摘と現状の照合・提言 |
+| [ERP刷新 IT戦略提言](docs/handover-2026/03_proposals/03_erp-renewal-it-strategy-proposal.md) | 次期ERP刷新に向けたIT戦略の整理 |
+| [実行計画](docs/handover-2026/03_proposals/04_matsushima-observations-execution-plan.md) | 次フェーズへの接続・推進計画 |
+
+### V5バージョンアップ効果・教訓
+
+| ドキュメント | 内容 |
+|---|---|
+| [担当者インタビュー（定量効果）](docs/handover-2026/06_v5-effectiveness/v5-effectiveness-interview.md) | 月次処理87.5%削減等の定量効果・プロジェクト学習 |
+| [プロジェクト課題と教訓](docs/handover-2026/06_v5-effectiveness/v5-project-lessons-learned.md) | 事前調査不足・PM交代・リモート限界・ベンダー体制崩壊 |
+
+---
+
+## 参照元 外部ドキュメント（SharePoint）
+
+| ドキュメント名 | リンク |
+|---|---|
+| 既存ERPの長期運用を実現した5つの要因分析 | [Word](https://yschemjp-my.sharepoint.com/personal/matsushima_yschem_co_jp/_layouts/15/Doc.aspx?sourcedoc=%7B8D23A03C-D3E7-4612-B676-07392DCF1E75%7D&file=%E6%97%A2%E5%AD%98ERP%E3%81%AE%E9%95%B7%E6%9C%9F%E9%81%8B%E7%94%A8%E3%82%92%E5%AE%9F%E7%8F%BE%E3%81%97%E3%81%9F5%E3%81%A4%E3%81%AE%E8%A6%81%E5%9B%A0%E5%88%86%E6%9E%90.docx&action=default&mobileredirect=true) |
+| 基幹システム導入の変遷と次世代ERPへの課題 | [Word](https://yschemjp-my.sharepoint.com/personal/matsushima_yschem_co_jp/_layouts/15/Doc.aspx?sourcedoc=%7B48BDA3A9-30C1-4262-AF03-A15B2C2A56D2%7D&file=%E5%9F%BA%E5%B9%B9%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%B0%8E%E5%85%A5%E3%81%AE%E5%A4%89%E9%81%B7%E3%81%A8%E6%AC%A1%E4%B8%96%E4%BB%A3ERP%E3%81%B8%E3%81%AE%E8%AA%B2%E9%A1%8C.docx&action=default&mobileredirect=true) |
+| 基幹システム導入の変遷と次世代ERPへの課題（DX基盤の再構築） | [Word](https://yschemjp-my.sharepoint.com/personal/matsushima_yschem_co_jp/_layouts/15/Doc.aspx?sourcedoc=%7B1FC38B0D-3FDA-4819-BC12-7386807AE65E%7D&file=%E5%9F%BA%E5%B9%B9%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%B0%8E%E5%85%A5%E3%81%AE%E5%A4%89%E9%81%B7%E3%81%A8%E6%AC%A1%E4%B8%96%E4%BB%A3ERP%E3%81%B8%E3%81%AE%E8%AA%B2%E9%A1%8C%EF%BC%9A%E6%8C%81%E7%B6%9A%E7%9A%84%E6%88%90%E9%95%B7%E3%81%AB%E5%90%91%E3%81%91%E3%81%9FDX%E5%9F%BA%E7%9B%A4%E3%81%AE%E5%86%8D%E6%A7%8B%E7%AF%89.docx&action=default&mobileredirect=true) |
+| 基幹システム刷新の軌跡と次期ERPへの展望 | [Word](https://yschemjp-my.sharepoint.com/personal/matsushima_yschem_co_jp/_layouts/15/Doc.aspx?sourcedoc=%7B43F69FDF-FB9B-40AB-AE5A-2E93286F641C%7D&file=%E5%9F%BA%E5%B9%B9%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%88%B7%E6%96%B0%E3%81%AE%E8%BB%8C%E8%B7%A1%E3%81%A8%E6%AC%A1%E6%9C%9FERP%E3%81%B8%E3%81%AE%E5%B1%95%E6%9C%9B.docx&action=default&mobileredirect=true) |
+| 2031年ERP刷新に向けた完遂戦略書 | [Word](https://yschemjp-my.sharepoint.com/personal/matsushima_yschem_co_jp/_layouts/15/Doc.aspx?sourcedoc=%7B9CB811CE-3107-4B43-BD70-54F4C49A2F32%7D&file=2031%E5%B9%B4ERP%E5%88%B7%E6%96%B0%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E5%AE%8C%E9%81%82%E6%88%A6%E7%95%A5%E6%9B%B8.docx&action=default&mobileredirect=true) |
+
+---
+
+## 本文コンテンツ（以下、分析・提言の記録）
+
+---
+
 ありがとうございます。ご提供いただいた **3点の資料全体を横断した要約** を、意思決定に使いやすい形でまとめます。
 
 ***
