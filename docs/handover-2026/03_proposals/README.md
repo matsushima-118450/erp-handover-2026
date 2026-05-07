@@ -9,8 +9,9 @@ PoC結果を踏まえた提言と実行計画を管理します。
 | [01_matsushima-advisory-to-is-dept.md](01_matsushima-advisory-to-is-dept.md) | 情報システム部門あて助言資料（瑞穂PJ参画者・再雇用スタッフとしての現状所見） | 情報システム部門 | 2026-04-30 |
 | [02_matsushima-observations-executive-summary.md](02_matsushima-observations-executive-summary.md) | ERP刷新 経営向けサマリー（三菱UFJ指摘と現状照合含む） | 経営層 | 2026-04-28 |
 | [03_erp-renewal-it-strategy-proposal.md](03_erp-renewal-it-strategy-proposal.md) | ERP刷新 IT戦略提言 | 経営層・情報システム部門 | 2026-04-28 |
-| [04_matsushima-observations-execution-plan.md](04_matsushima-observations-execution-plan.md) | 実行計画検計時のイメージ用参考例（WBS・アクション・リスク） | 引き継ぎ先 | 2026-04-28 |
+| [04_matsushima-observations-execution-plan.md](04_matsushima-observations-execution-plan.md) | 実行計画検討時のイメージ用参考例（WBS・アクション・リスク） | 引き継ぎ先 | 2026-04-28 |
 | [05_matsushima-observations-erp-refresh-and-system-context.md](05_matsushima-observations-erp-refresh-and-system-context.md) | ERPシステムコンテキスト整理（背景資料） | 引き継ぎ先 | 2026-04-28 |
+| [06_ai-era-euc-and-is-role-shift-proposal.md](06_ai-era-euc-and-is-role-shift-proposal.md) | AI時代のEUC底上げと情シス役割転換に関する提言（2031年ERP刷新前提） | 経営層・情報システム部門・業務部門 | 2026-05-07 |
 | [matsushima-observations.md](matsushima-observations.md) | 松島所感・詳細版 | 引き継ぎ先 | 2026-04-28 |
 
 ## 記録項目

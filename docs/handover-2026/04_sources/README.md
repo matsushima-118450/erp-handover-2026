@@ -2,6 +2,9 @@
 
 元資料の所在と要点を管理します。
 
+## Git未利用者向け参照ガイド
+- [Gitを見られない人向け参照ガイド（ファイルサーバ版）](2026-05-07_non-git-reference-guide.md)
+
 ## ファイル管理方針
 - PDF / PowerPoint / Excel / Word などのバイナリファイルは **GitHub には置かない**。
 - 元ファイルは SharePoint 上の専用フォルダに保管し、下記リンク表にURLを記録する。

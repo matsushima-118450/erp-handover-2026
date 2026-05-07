@@ -5,6 +5,9 @@
 
 - docs/handover-2026/
 - docs/handover-2026/README.md
+- docs/handover-2026/viewer/index.html
+- docs/handover-2026/02_poc-ghec-copilot/2026-05-07_copilot-driven-repo-build-process.md
+- docs/handover-2026/04_sources/2026-05-07_non-git-reference-guide.md
 
 ## ファイル管理方針
 **GitHub には Markdown・テキスト・スクリプトのみを保管する。**  

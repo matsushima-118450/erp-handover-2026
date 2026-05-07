@@ -1,0 +1,49 @@
+﻿<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Handover Docs Viewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1>引き継ぎ資料ビューア</h1>
+        <p>Markdownを読みやすいHTMLに変換して表示します。</p>
+      </div>
+      <span class="pill">Modern Mode</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <h2>資料一覧</h2>
+      <nav>
+        <ul id="docList"></ul>
+      </nav>
+      <div class="tips">
+        <p>読み込みできない場合:</p>
+        <ol>
+          <li>Webサーバ経由で開く（推奨）</li>
+          <li>または下のボタンでローカルmdを選択</li>
+        </ol>
+        <input id="fileInput" type="file" accept=".md,.txt" />
+      </div>
+    </aside>
+
+    <section class="content">
+      <div class="meta">
+        <span class="meta-label">表示中:</span>
+        <span id="currentPath">未選択</span>
+      </div>
+      <article id="viewer" class="markdown-body">
+        <p>左の資料一覧からドキュメントを選択してください。</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
