@@ -1,65 +1,91 @@
-﻿# 引き継ぎ資料（システム変遷とPoC総括）
+# 引き継ぎ資料（システム変遷とPoC総括）
 
-## 資料保存フォルダ
-引き継ぎ資料の詳細は以下フォルダで段階的に整理する。
+> **はじめに読む方へ**
+>
+> この資料は、松島が退職にあたり後任者のために残した引き継ぎ資料です。
+> 単なる業務手順書ではなく、**42年のシステム変遷の記録と、2031年ERP刷新に向けた問いかけ**を含みます。
+>
+> まず、あなたの立場に合わせた読み始め方を選んでください。
 
-- docs/handover-2026/
-- docs/handover-2026/README.md
-- docs/handover-2026/viewer/index.html
-- docs/handover-2026/02_poc-ghec-copilot/2026-05-07_copilot-driven-repo-build-process.md
-- docs/handover-2026/04_sources/2026-05-07_non-git-reference-guide.md
+---
+
+## あなたはどこから読みますか？
+
+| あなたの立場 | まず読む資料 |
+|---|---|
+| 経営層・意思決定者 | [ERP刷新 経営向けサマリー](docs/handover-2026/03_proposals/02_matsushima-observations-executive-summary.md) |
+| 情報システム部門の担当者 | [情報システム部門あて助言資料](docs/handover-2026/03_proposals/01_matsushima-advisory-to-is-dept.md) |
+| 業務部門の管理職 | [AI時代のEUCと情シス役割転換（問いかけ集）](docs/handover-2026/03_proposals/06_ai-era-euc-and-is-role-shift-proposal.md) |
+| 全体像をまず把握したい | [引き継ぎ資料インデックス](docs/handover-2026/README.md) |
+| Gitに不慣れ・ブラウザで読みたい | [ビューアを起動する →](#ビューア閲覧方法) |
+
+---
+
+## 主要資料へのリンク
+
+### 提言・所見（03_proposals）
+
+| 資料 | 内容 | 宛先 |
+|---|---|---|
+| [情報システム部門あて助言資料](docs/handover-2026/03_proposals/01_matsushima-advisory-to-is-dept.md) | 1984年〜2026年のシステム史・構造的課題・具体的助言 | 情報システム部門 |
+| [ERP刷新 経営向けサマリー](docs/handover-2026/03_proposals/02_matsushima-observations-executive-summary.md) | 現状認識・V5評価・2009年三菱UFJ指摘との照合 | 経営層 |
+| [ERP刷新 IT戦略提言](docs/handover-2026/03_proposals/03_erp-renewal-it-strategy-proposal.md) | 全社IT構造の整理・生成AI活用の方向性 | 経営層・情報システム部門 |
+| [実行計画（参考例）](docs/handover-2026/03_proposals/04_matsushima-observations-execution-plan.md) | WBS・アクション・リスク（議論の出発点として） | 引き継ぎ先 |
+| [AI時代のEUCと情シス役割転換](docs/handover-2026/03_proposals/06_ai-era-euc-and-is-role-shift-proposal.md) | 2031年刷新に向けて立ち止まって考えるための問いかけ集 | 全員 |
+
+### 背景・歴史（01_timeline）
+
+| 資料 | 内容 |
+|---|---|
+| [コンピュータ化の歴史 1984-2003年](docs/handover-2026/01_timeline/1984-2003_system-evolution.md) | オフコン〜ERP化・BI活用までの進化史 |
+| [瑞穂PJ正式発足前の活動記録](docs/handover-2026/01_timeline/2009_pre-launch-activities.md) | 中期経営計画・CSF策定・発足経緯 |
+| [プロジェクト時系列整理計画](docs/handover-2026/01_timeline/2026-04-28_project-chronology-plan.md) | V5経緯・人財育成・プロジェクト全体計画 |
+
+### V5バージョンアップ（06_v5-effectiveness）
+
+| 資料 | 内容 |
+|---|---|
+| [V5プロジェクト課題と教訓](docs/handover-2026/06_v5-effectiveness/v5-project-lessons-learned.md) | 事前調査不足・PM交代・ベンダー体制崩壊の詳細 |
+| [担当者インタビュー（定量効果）](docs/handover-2026/06_v5-effectiveness/v5-effectiveness-interview.md) | V5の定量効果の整理 |
+
+### PoC・ツール活用（02_poc-ghec-copilot）
+
+| 資料 | 内容 |
+|---|---|
+| [Copilot活用による資料整理プロセス](docs/handover-2026/02_poc-ghec-copilot/2026-05-07_copilot-driven-repo-build-process.md) | AIと協働してこのリポジトリを構築した進め方と教訓 |
+
+---
+
+## ビューア閲覧方法
+
+Gitに不慣れな方・ブラウザで読みたい方向けのビューアがあります。
+
+**起動方法（推奨）:**  
+[start-viewer.bat](docs/handover-2026/viewer/start-viewer.bat) をダブルクリックしてください。  
+ブラウザが自動で開きます。終了は `Ctrl+C` です。
+
+**PowerShellから起動する場合:**
+
+```powershell
+.\docs\handover-2026\viewer\start-viewer-server.ps1
+```
+
+---
 
 ## ファイル管理方針
-**GitHub には Markdown・テキスト・スクリプトのみを保管する。**  
-PDF・PowerPoint（.pptx）・Excel（.xlsx）・Word（.docx）などのバイナリファイルは GitHub には置かない。
 
-- 元資料の保管場所: SharePoint（準備中）
-- SharePoint 上に専用フォルダを確保し次第、各資料のリンクを `docs/handover-2026/04_sources/README.md` に追記する。
-- GitHub 側には SharePoint リンクと資料の概要・利用目的のみ記録する。
+**GitHub には Markdown・テキスト・スクリプトのみを保管する。**
 
-## 1. 背景
-matsushima の退職にあたり、過去から現在に至るシステム変遷の状況を整理し、後任者が短時間で全体像を把握できる状態にするため、本資料を作成する。
+| ファイル種別 | 保管場所 |
+|---|---|
+| .md / .txt / .sh / .bat / .ps1 | GitHub（本リポジトリ） |
+| .pdf / .pptx / .xlsx / .docx | SharePoint（準備中） |
 
-## 2. 本資料の目的
-- システムの変遷経緯を、時系列と論点を明確にして記録する。
-- この数カ月で実施した GitHub Enterprise Cloud および GitHub Copilot の PoC の内容と結果を整理する。
-- PoC で得られた知見をもとに、今後の運用・開発に向けた提言をまとめる。
-- GitHub 上に引き継ぎ資料として残し、関係者が継続的に参照・更新できる状態にする。
+SharePoint フォルダが確保され次第、[04_sources/README.md](docs/handover-2026/04_sources/README.md) に各資料のリンクと概要を追記する。
 
-## 3. システム変遷の整理方針
-- 過去から現在までの主要な変更点（構成、運用、開発プロセス）を時系列で整理する。
-- 各変更の背景、目的、期待効果、実際の効果をセットで記録する。
-- 未解決課題と継続検討事項を明確化し、次のアクションにつなげる。
+---
 
-## 4. PoC総括（GitHub Enterprise Cloud / GitHub Copilot）
-### 4.1 実施概要
-- 対象: GitHub Enterprise Cloud と GitHub Copilot の業務適用可能性の検証
-- 期間: 直近数カ月
-- 観点: 生産性、品質、レビュー効率、運用負荷、ガバナンス
+## この資料が伝えたいこと
 
-### 4.2 主な確認事項
-- 開発フローへの適合性（Issue/PR運用、レビュー、承認プロセス）
-- Copilot 活用時の実装速度・レビュー観点の変化
-- リポジトリ運用ルールと権限設計の実効性
-- 監査・セキュリティ要件との整合性
-
-### 4.3 PoCから得られた示唆
-- 標準化された運用ルールがあるほど、PoC成果は再現しやすい。
-- Copilot は実装初速向上に寄与する一方、レビュー観点の明確化が不可欠。
-- 導入効果を定着させるには、ツール導入だけでなく運用設計と教育が必要。
-
-## 5. PoCからの提言
-1. 運用ルールの明文化
-Issue/PR テンプレート、レビュー観点、命名規約、ブランチ戦略を標準化し、リポジトリに明示する。
-
-2. Copilot 活用ガイドラインの整備
-利用対象、禁止事項、レビュー責任範囲、セキュリティ配慮事項を整理し、チーム共通ルール化する。
-
-3. 効果測定の継続
-リードタイム、レビュー時間、不具合件数などの指標を定点観測し、運用改善を継続する。
-
-4. 段階的展開
-対象チーム・領域を段階的に拡大し、課題を吸収しながら全体展開を進める。
-
-## 6. 引き継ぎにあたって
-本資料は、単発の報告ではなく継続更新される前提の運用ドキュメントとする。今後の更新では、変更履歴・意思決定理由・効果検証結果を追記し、ナレッジを資産として蓄積していく。
+> 「システムは作ったあとが本番である。運用・改善・継承・刷新、このサイクルを途切れさせないことが、情報システム部門の最も本質的な役割だと私は思っている。」  
+> — 松島所感より
