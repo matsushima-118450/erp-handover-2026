@@ -629,3 +629,7 @@ V5 プロジェクトも、そして現在の課題整理も、**実態として
 | [V5プロジェクト課題と教訓](../06_v5-effectiveness/v5-project-lessons-learned.md) | 事前調査不足・PM交代・ベンダー体制崩壊の詳細 |
 | [担当者インタビュー（定量効果）](../06_v5-effectiveness/v5-effectiveness-interview.md) | V5の定量効果の整理 |
 | [AI時代のEUC底上げと情シス役割転換に関する提言](06_ai-era-euc-and-is-role-shift-proposal.md) | AI時代の役割転換とEUC育成を軸にした2031年ERP刷新成功条件 |
+
+---
+
+> **この文書の前提が変わる条件：** ERP刷新プロジェクトが正式発足した時点で、Section 3（具体的助言）の内容は実行計画（[04](04_matsushima-observations-execution-plan.md)）に統合して見直すこと。
