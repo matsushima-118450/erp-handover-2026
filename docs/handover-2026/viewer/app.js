@@ -6,7 +6,10 @@
   { title: "経営向けサマリー", path: "../03_proposals/02_matsushima-observations-executive-summary.md", kind: "proposal" },
   { title: "AI時代EUC提言", path: "../03_proposals/06_ai-era-euc-and-is-role-shift-proposal.md", kind: "proposal" },
   { title: "非Git参照ガイド", path: "../04_sources/2026-05-07_non-git-reference-guide.md", kind: "guide" },
-  { title: "Copilot構築プロセス", path: "../02_poc-ghec-copilot/2026-05-07_copilot-driven-repo-build-process.md", kind: "poc" }
+  { title: "Copilot構築プロセス", path: "../02_poc-ghec-copilot/2026-05-07_copilot-driven-repo-build-process.md", kind: "poc" },
+  { title: "研修教材ガイド", path: "../07_training-fiction/README.md", kind: "training" },
+  { title: "物語: 3月の壁", path: "../07_training-fiction/3月の壁.md", kind: "training" },
+  { title: "物語: 朝霧化工_nexsus", path: "../07_training-fiction/朝霧化工_nexsus.md", kind: "training" }
 ];
 
 const viewer = document.getElementById("viewer");
@@ -24,6 +27,8 @@ function iconSvg(kind) {
       return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6"/><path d="M10 3v4l-4 7a5 5 0 0 0 4.3 7h3.4A5 5 0 0 0 18 14l-4-7V3"/></svg>';
     case "guide":
       return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h8a3 3 0 0 1 3 3v11H7a3 3 0 0 0-3 3z"/><path d="M20 5h-8a3 3 0 0 0-3 3"/></svg>';
+    case "training":
+      return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7l8-4 8 4-8 4-8-4z"/><path d="M4 12l8 4 8-4"/><path d="M4 17l8 4 8-4"/></svg>';
     default:
       return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h10l4 4v14H7z"/><path d="M17 3v4h4"/></svg>';
   }

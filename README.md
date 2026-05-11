@@ -54,6 +54,17 @@
 |---|---|
 | [Copilot活用による資料整理プロセス](docs/handover-2026/02_poc-ghec-copilot/2026-05-07_copilot-driven-repo-build-process.md) | AIと協働してこのリポジトリを構築した進め方と教訓 |
 
+### 研修教材（07_training-fiction）
+
+| 資料 | 内容 |
+|---|---|
+| [プロジェクト追体験教材（フィクション）](docs/handover-2026/07_training-fiction/README.md) | 実際の事実・論点をもとに再構成した研修用物語教材 |
+| [講師用進行ガイド（90分）](docs/handover-2026/07_training-fiction/INSTRUCTOR_GUIDE_90min.md) | 研修の進行台本、討議テーマ、成果物定義 |
+| [研修当日チェックリスト（90分）](docs/handover-2026/07_training-fiction/TRAINING_DAY_CHECKLIST.md) | 当日運用の準備・持ち物・進行・回収物チェック |
+| [判断ログテンプレート（A4・1枚）](docs/handover-2026/07_training-fiction/DECISION_LOG_TEMPLATE.md) | 事実と解釈を分けた意思決定記録フォーマット |
+| [判断ログ（空欄版・印刷用）](docs/handover-2026/07_training-fiction/DECISION_LOG_BLANK_PRINT.md) | 受講者記入用の空欄シート |
+| [判断ログ（講師採点用チェック版）](docs/handover-2026/07_training-fiction/DECISION_LOG_INSTRUCTOR_CHECKLIST.md) | 講師評価観点とフィードバック記録用 |
+
 ---
 
 ## ビューア閲覧方法
